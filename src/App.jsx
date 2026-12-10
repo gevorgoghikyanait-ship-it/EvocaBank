@@ -3,6 +3,8 @@ import Navbar from "./components/Navbar";
 import HeroSlider from "./components/HeroSlider";
 import BiometricSection from "./components/BiometricSection";
 import BestFromEvocaSection from "./components/BestFromEvocaSection";
+import CardsShowcaseSection from "./components/CardsShowcaseSection";
+import CalculatorsSection from "./components/CalculatorsSection";
 
 export default function App() {
   return (
@@ -12,6 +14,8 @@ export default function App() {
       <HeroSlider />
       <BiometricSection />
       <BestFromEvocaSection />
+      <CardsShowcaseSection />
+      <CalculatorsSection />
     </div>
   );
 }

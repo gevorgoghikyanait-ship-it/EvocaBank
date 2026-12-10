@@ -1,0 +1,233 @@
+.evoca-cards-section {
+  width: 100%;
+  background-color: #f7f8fc;
+  padding: 56px 24px 64px;
+  font-family: "Noto Sans Armenian", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.evoca-cards-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 150px minmax(280px, 430px) minmax(300px, 420px);
+  align-items: center;
+  justify-content: space-between;
+  gap: 44px;
+}
+
+/* Ձախ սյունակ՝ սլաքներ և 3 փոքր քարտ */
+.evoca-cards-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.evoca-cards-arrow-btn {
+  width: 36px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.evoca-cards-arrow-btn:hover {
+  background-color: rgba(93, 18, 210, 0.08);
+}
+
+.evoca-cards-arrow-btn:first-child:hover {
+  transform: translateY(-2px);
+}
+
+.evoca-cards-arrow-btn:last-child:hover {
+  transform: translateY(2px);
+}
+
+.evoca-cards-thumbs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.evoca-cards-thumb-item {
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.evoca-cards-thumb-item:hover {
+  transform: translateY(-2px);
+}
+
+.evoca-cards-thumb-box {
+  width: 96px;
+  height: 60px;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(24, 16, 56, 0.12);
+  background-color: #ffffff;
+  display: block;
+}
+
+.evoca-cards-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.evoca-cards-thumb-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #262626;
+  line-height: 1.3;
+  text-align: center;
+  max-width: 120px;
+}
+
+/* Կենտրոնական մեծ քարտ */
+.evoca-cards-featured {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.evoca-cards-hero-wrap {
+  width: 100%;
+  max-width: 390px;
+  aspect-ratio: 415 / 261;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 14px 30px rgba(20, 12, 48, 0.16);
+  background-color: #161028;
+}
+
+.evoca-cards-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  animation: evocaCardFadeIn 0.28s ease;
+}
+
+.evoca-cards-hero-shadow {
+  width: 78%;
+  height: 14px;
+  margin-top: 18px;
+  border-radius: 9999px;
+  background: radial-gradient(ellipse at center, rgba(30, 24, 60, 0.18) 0%, rgba(30, 24, 60, 0) 72%);
+  filter: blur(4px);
+}
+
+@keyframes evocaCardFadeIn {
+  from {
+    opacity: 0.45;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Աջ տեքստային հատված */
+.evoca-cards-info {
+  max-width: 410px;
+}
+
+.evoca-cards-title {
+  margin: 0 0 18px 0;
+  color: #1e1e24;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.evoca-cards-desc-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.evoca-cards-desc {
+  margin: 0;
+  color: #44444e;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.62;
+}
+
+.evoca-cards-more-btn {
+  min-width: 164px;
+  height: 44px;
+  padding: 0 28px;
+  border: none;
+  border-radius: 9999px;
+  background-color: #5d12d2;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(93, 18, 210, 0.24);
+  transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+}
+
+.evoca-cards-more-btn:hover {
+  background-color: #4b0eb0;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(93, 18, 210, 0.3);
+}
+
+.evoca-cards-more-btn:active {
+  transform: translateY(0);
+}
+
+/* Ադապտիվություն */
+@media (max-width: 992px) {
+  .evoca-cards-container {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: 32px;
+  }
+
+  .evoca-cards-sidebar {
+    order: 2;
+  }
+
+  .evoca-cards-thumbs {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .evoca-cards-arrow-btn {
+    display: none;
+  }
+
+  .evoca-cards-featured {
+    order: 1;
+    width: 100%;
+  }
+
+  .evoca-cards-info {
+    order: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}

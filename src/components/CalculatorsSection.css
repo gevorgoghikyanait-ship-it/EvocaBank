@@ -1,0 +1,318 @@
+.evoca-calc-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 56px 24px 72px;
+  font-family: "Noto Sans Armenian", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.evoca-calc-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.evoca-calc-heading {
+  margin: 0 0 28px 0;
+  color: #1f1f24;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* Վերին ներդիրներ */
+.evoca-calc-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 8px;
+}
+
+.evoca-calc-tab {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 13px 38px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6c6c78;
+  cursor: pointer;
+  border-radius: 10px 10px 0 0;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.evoca-calc-tab.is-active {
+  background-color: #fbfafe;
+  color: #1f1f24;
+  box-shadow: 0 -8px 20px rgba(34, 10, 82, 0.05);
+  z-index: 2;
+}
+
+/* Հիմնական սպիտակ/մանուշակագույն երանգով բլոկը */
+.evoca-calc-panel {
+  position: relative;
+  z-index: 1;
+  background-color: #fcfbfe;
+  border-radius: 12px;
+  padding: 40px 44px 36px;
+  box-shadow: 0 12px 34px rgba(34, 10, 82, 0.08);
+}
+
+.evoca-calc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 32px 68px;
+  align-items: start;
+}
+
+.evoca-calc-field {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Հորիզոնական դաշտ՝ ձախում պիտակ, աջում արժեք */
+.evoca-calc-box {
+  height: 54px;
+  padding: 0 20px;
+  border: 1px solid #d9d9df;
+  border-radius: 5px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.evoca-calc-box:focus-within {
+  border-color: #5d12d2;
+  box-shadow: 0 0 0 3px rgba(93, 18, 210, 0.1);
+}
+
+.evoca-calc-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #202026;
+  white-space: nowrap;
+}
+
+.evoca-calc-suffix-group {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.evoca-calc-value-input {
+  width: 140px;
+  border: none;
+  background: transparent;
+  text-align: right;
+  font-size: 19px;
+  font-weight: 700;
+  color: #1f1f24;
+  outline: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.evoca-calc-value-input.is-compact {
+  width: 72px;
+}
+
+.evoca-calc-value-input::-webkit-outer-spin-button,
+.evoca-calc-value-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.evoca-calc-suffix {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #202026;
+}
+
+/* Սլայդեր և եռանկյուն ցուցիչ */
+.evoca-calc-slider-wrap {
+  position: relative;
+  height: 16px;
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+}
+
+.evoca-calc-pointer {
+  position: absolute;
+  top: 2px;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 7px solid #5d12d2;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.evoca-calc-range {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 14px;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.evoca-calc-bounds {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #4f4f58;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Մարման ձև՝ radio կոճակներ */
+.evoca-calc-repayment {
+  padding-top: 4px;
+}
+
+.evoca-calc-repayment-title {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #26262e;
+  margin-bottom: 16px;
+}
+
+.evoca-calc-radio-row {
+  display: flex;
+  align-items: center;
+  gap: 84px;
+}
+
+.evoca-calc-radio-label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #1f1f24;
+}
+
+.evoca-calc-radio-input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.evoca-calc-radio-custom {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  border: 1.5px solid #d5d5de;
+  background-color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease;
+}
+
+.evoca-calc-radio-input:checked + .evoca-calc-radio-custom {
+  border-color: #5d12d2;
+}
+
+.evoca-calc-radio-input:checked + .evoca-calc-radio-custom::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: #5d12d2;
+}
+
+/* Հաշվարկի արդյունքի բլոկը */
+.evoca-calc-result-box {
+  margin-top: 28px;
+  padding: 18px 22px;
+  border-radius: 8px;
+  background-color: #f3ecff;
+  border: 1px solid #dfd0ff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 48px;
+}
+
+.evoca-calc-result-label {
+  display: block;
+  font-size: 12px;
+  color: #4f4668;
+  margin-bottom: 4px;
+}
+
+.evoca-calc-result-val {
+  font-size: 17px;
+  font-weight: 700;
+  color: #470aa8;
+}
+
+/* Ներքևի ծանուցում և «Հաշվել» կոճակ */
+.evoca-calc-footer {
+  margin-top: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.evoca-calc-disclaimer {
+  margin: 0;
+  font-size: 12.5px;
+  color: #36363e;
+}
+
+.evoca-calc-submit-btn {
+  min-width: 176px;
+  height: 44px;
+  padding: 0 32px;
+  border: none;
+  border-radius: 9999px;
+  background-color: #5d12d2;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(93, 18, 210, 0.24);
+  transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+}
+
+.evoca-calc-submit-btn:hover {
+  background-color: #4b0eb0;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(93, 18, 210, 0.3);
+}
+
+/* Ադապտիվություն */
+@media (max-width: 860px) {
+  .evoca-calc-panel {
+    padding: 28px 22px;
+  }
+
+  .evoca-calc-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .evoca-calc-radio-row {
+    gap: 40px;
+  }
+
+  .evoca-calc-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .evoca-calc-submit-btn {
+    width: 100%;
+  }
+}
