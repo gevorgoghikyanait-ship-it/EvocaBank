@@ -1,0 +1,246 @@
+.evoca-best-section {
+  position: relative;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 58px 24px 68px;
+  overflow: hidden;
+  user-select: none;
+  font-family: "Noto Sans Armenian", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Վերևի ձախ-աջ մանուշակագույն կոր ֆոնը */
+.evoca-best-top-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 365px;
+  background-color: #5D12D2;
+  border-top-right-radius: 260px;
+  border-bottom-right-radius: 260px;
+  z-index: 1;
+}
+
+/* Ներքևի աջ մանուշակագույն կոր ֆոնը */
+.evoca-best-bottom-bg {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 76%;
+  height: 118px;
+  background-color: #5D12D2;
+  border-top-left-radius: 140px;
+  z-index: 1;
+}
+
+/* Հիմնական կոնտեյներ */
+.evoca-best-container {
+  position: relative;
+  z-index: 3;
+  max-width: 1160px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+}
+
+/* Ձախ հատված՝ կետիկավոր շրջանակ և արձան */
+.evoca-best-left {
+  position: relative;
+  flex: 0 0 320px;
+  min-height: 455px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.evoca-best-dotted-circle {
+  position: absolute;
+  top: 22px;
+  left: 16px;
+  width: 280px;
+  height: 280px;
+  border-radius: 9999px;
+  background-image: radial-gradient(#8A52E8 1.7px, transparent 1.7px);
+  background-size: 13px 13px;
+  opacity: 0.72;
+  z-index: 1;
+}
+
+.evoca-best-statue-img,
+.evoca-best-statue-svg {
+  position: relative;
+  z-index: 2;
+  width: 295px;
+  height: 450px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Աջ հատված */
+.evoca-best-right {
+  flex: 1;
+  max-width: 780px;
+}
+
+.evoca-best-heading {
+  margin: 0 0 28px 0;
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.2px;
+}
+
+/* 2x2 քարտերի ցանց */
+.evoca-best-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 28px;
+}
+
+.evoca-best-card {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 28px 26px 26px;
+  min-height: 168px;
+  box-shadow: 0 10px 28px rgba(34, 10, 82, 0.11);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.evoca-best-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(34, 10, 82, 0.16);
+}
+
+/* Քարտի վերևի ձախ մոխրագույն պիտակը */
+.evoca-best-badge {
+  position: absolute;
+  top: -11px;
+  left: 18px;
+  background-color: #E5E5E7;
+  color: #4A4A4A;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 5px 12px;
+  border-radius: 3px;
+}
+
+.evoca-best-card-title {
+  margin: 4px 0 14px 0;
+  color: #1F1F1F;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.evoca-best-card-desc {
+  margin: 0;
+  color: #4D4D4D;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.58;
+}
+
+/* Դեկորատիվ երկրաչափական տարրեր */
+.evoca-shape {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.evoca-shape-purple-tri {
+  top: 112px;
+  left: 96px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 17px solid transparent;
+  border-bottom: 28px solid #A855F7;
+  transform: rotate(-28deg);
+}
+
+.evoca-shape-pink-zigzag {
+  top: 244px;
+  left: 82px;
+  width: 34px;
+  height: 14px;
+  background: linear-gradient(135deg, transparent 42%, #F472B6 42%, #F472B6 58%, transparent 58%) 0 0 / 11px 14px repeat-x;
+}
+
+.evoca-shape-yellow-dot {
+  bottom: 138px;
+  left: 72px;
+  width: 11px;
+  height: 11px;
+  border-radius: 9999px;
+  background-color: #FACC15;
+}
+
+.evoca-shape-top-tri {
+  top: -6px;
+  right: 112px;
+  width: 0;
+  height: 0;
+  border-left: 13px solid transparent;
+  border-right: 13px solid transparent;
+  border-top: 22px solid #C084FC;
+}
+
+.evoca-shape-yellow-tri {
+  top: 116px;
+  right: 54px;
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 14px solid transparent;
+  border-bottom: 22px solid #FACC15;
+  transform: rotate(18deg);
+}
+
+.evoca-shape-right-dots {
+  top: 162px;
+  right: 126px;
+  width: 118px;
+  height: 118px;
+  border-radius: 9999px;
+  background-image: radial-gradient(#3E099C 1.8px, transparent 1.8px);
+  background-size: 11px 11px;
+  opacity: 0.7;
+}
+
+.evoca-shape-pink-ring {
+  bottom: 42px;
+  right: 54px;
+  width: 24px;
+  height: 14px;
+  border-radius: 9999px;
+  border: 5px solid #EC4899;
+  transform: rotate(-24deg);
+}
+
+/* Ադապտիվություն */
+@media (max-width: 992px) {
+  .evoca-best-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .evoca-best-left {
+    flex: none;
+    min-height: 360px;
+  }
+
+  .evoca-best-statue-img,
+  .evoca-best-statue-svg {
+    height: 350px;
+    width: 230px;
+  }
+
+  .evoca-best-grid {
+    grid-template-columns: 1fr;
+  }
+}
