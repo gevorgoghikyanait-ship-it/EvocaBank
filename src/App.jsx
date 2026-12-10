@@ -8,6 +8,7 @@ import CalculatorsSection from "./components/CalculatorsSection";
 import OnlineMobileBankingSection from "./components/OnlineMobileBankingSection";
 import PartnersSection from "./components/PartnersSection";
 import LatestNewsSection from "./components/LatestNewsSection";
+import RatesAndAddressesSection from "./components/RatesAndAddressesSection";
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
       <OnlineMobileBankingSection />
       <PartnersSection />
       <LatestNewsSection />
+      <RatesAndAddressesSection />
     </div>
   );
 }

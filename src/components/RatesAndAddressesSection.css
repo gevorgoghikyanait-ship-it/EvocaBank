@@ -1,0 +1,319 @@
+.evoca-rates-addr-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 56px 24px 72px;
+  font-family: "Noto Sans Armenian", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.evoca-rates-addr-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(240px, 0.85fr);
+  align-items: start;
+  gap: 56px;
+}
+
+/* Ծանուցման տեքստը */
+.evoca-rates-notice {
+  margin: 0 0 36px 0;
+  font-size: 16.5px;
+  font-weight: 500;
+  line-height: 1.56;
+  color: #1f1f24;
+  max-width: 650px;
+}
+
+/* Ներդիրներ */
+.evoca-rates-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.evoca-rates-tab {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 13px 26px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6f6f79;
+  cursor: pointer;
+  border-radius: 10px 10px 0 0;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.evoca-rates-tab.is-active {
+  background-color: #fcfbfe;
+  color: #1f1f24;
+  box-shadow: 0 -8px 18px rgba(34, 12, 82, 0.05);
+  z-index: 2;
+}
+
+/* Հիմնական քարտ */
+.evoca-rates-card {
+  position: relative;
+  z-index: 1;
+  background-color: #fcfbfe;
+  border-radius: 10px;
+  padding: 24px 28px 22px;
+  box-shadow: 0 12px 30px rgba(34, 12, 82, 0.07);
+  display: grid;
+  grid-template-columns: 1.35fr 0.95fr;
+  gap: 32px;
+  align-items: center;
+}
+
+/* Ձախ աղյուսակը */
+.evoca-rates-cols-header {
+  display: grid;
+  grid-template-columns: 96px 1fr 1fr;
+  align-items: center;
+  padding: 0 12px 10px 0;
+  font-size: 11px;
+  color: #9696a2;
+}
+
+.evoca-rates-cols-header span:not(:first-child) {
+  text-align: center;
+}
+
+.evoca-rates-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.evoca-rates-row {
+  display: grid;
+  grid-template-columns: 96px 1fr 1fr;
+  align-items: center;
+  padding: 13px 12px 13px 0;
+  border-bottom: 1px solid #ececf3;
+}
+
+.evoca-rates-currency {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #1f1f24;
+}
+
+.evoca-flag-circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+  flex-shrink: 0;
+}
+
+.evoca-rates-val-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.evoca-rates-arrow {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+}
+
+.evoca-rates-arrow.is-down {
+  border-top: 6px solid #e04646;
+}
+
+.evoca-rates-arrow.is-up {
+  border-bottom: 6px solid #28a745;
+}
+
+.evoca-rates-num {
+  min-width: 36px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f1f24;
+  font-variant-numeric: tabular-nums;
+}
+
+.evoca-rates-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 12px 0 0;
+  font-size: 10.5px;
+}
+
+.evoca-rates-date {
+  color: #b5b5c0;
+}
+
+.evoca-rates-other-link {
+  color: #5d12d2;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.evoca-rates-other-link:hover {
+  text-decoration: underline;
+}
+
+/* Աջ փոխարկիչը */
+.evoca-converter-side {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.evoca-converter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.evoca-converter-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #26262e;
+}
+
+.evoca-converter-input-box {
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid #d4d4dc;
+  border-radius: 5px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.evoca-converter-input-box:focus-within {
+  border-color: #5d12d2;
+}
+
+.evoca-converter-amount {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1f1f24;
+  outline: none;
+}
+
+.evoca-converter-amount::-webkit-outer-spin-button,
+.evoca-converter-amount::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.evoca-converter-select-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.evoca-converter-select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
+  background: transparent;
+  padding-right: 16px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #5d12d2;
+  cursor: pointer;
+  outline: none;
+}
+
+.evoca-converter-chevron {
+  position: absolute;
+  right: 0;
+  pointer-events: none;
+}
+
+/* Մեր հասցեները սյունակ */
+.evoca-addresses-col {
+  padding-top: 12px;
+}
+
+.evoca-addresses-title {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #1f1f24;
+}
+
+.evoca-addresses-subtitle {
+  margin: 0 0 22px 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #6a6a74;
+}
+
+.evoca-addresses-visual {
+  width: 240px;
+  max-width: 100%;
+  margin-bottom: 18px;
+}
+
+.evoca-addresses-map-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.evoca-addresses-map-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 35px;
+  padding: 0 18px;
+  border-radius: 9999px;
+  background-color: #ebe2ff;
+  color: #5d12d2;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.18s ease;
+}
+
+.evoca-addresses-map-btn:hover {
+  background-color: #dfd0ff;
+  transform: translateY(-1px);
+}
+
+/* Ադապտիվություն */
+@media (max-width: 960px) {
+  .evoca-rates-addr-container {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .evoca-rates-notice {
+    max-width: none;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 680px) {
+  .evoca-rates-card {
+    grid-template-columns: 1fr;
+    padding: 20px 18px;
+  }
+}
