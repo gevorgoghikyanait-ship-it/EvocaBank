@@ -6,6 +6,7 @@ import BestFromEvocaSection from "./components/BestFromEvocaSection";
 import CardsShowcaseSection from "./components/CardsShowcaseSection";
 import CalculatorsSection from "./components/CalculatorsSection";
 import OnlineMobileBankingSection from "./components/OnlineMobileBankingSection";
+import PartnersSection from "./components/PartnersSection";
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
       <CardsShowcaseSection />
       <CalculatorsSection />
       <OnlineMobileBankingSection />
+      <PartnersSection />
     </div>
   );
 }
