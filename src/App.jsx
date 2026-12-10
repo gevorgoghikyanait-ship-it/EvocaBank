@@ -1,6 +1,7 @@
 import Header from "./components/Header";
 import Navbar from "./components/Navbar";
 import HeroSlider from "./components/HeroSlider";
+import BiometricSection from "./components/BiometricSection";
 
 export default function App() {
   return (
@@ -8,6 +9,7 @@ export default function App() {
       <Header />
       <Navbar />
       <HeroSlider />
+      <BiometricSection />
     </div>
   );
 }

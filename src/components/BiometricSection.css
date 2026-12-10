@@ -1,0 +1,164 @@
+.evoca-bio-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 52px 24px 68px;
+  overflow: hidden;
+  user-select: none;
+  font-family: "Noto Sans Armenian", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.evoca-bio-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+}
+
+/* Ձախ կողմ՝ կետիկավոր շրջանակ և դեմքի նկար */
+.evoca-bio-visual {
+  position: relative;
+  flex: 0 0 470px;
+  height: 455px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.evoca-bio-dots-ring {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -48%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.evoca-bio-face-img {
+  position: relative;
+  z-index: 2;
+  width: 390px;
+  max-width: 100%;
+  height: 440px;
+  object-fit: contain;
+  object-position: center bottom;
+  display: block;
+}
+
+/* Աջ կողմ՝ տեքստային բովանդակություն */
+.evoca-bio-content {
+  flex: 1;
+  max-width: 535px;
+  padding-top: 10px;
+}
+
+.evoca-bio-title {
+  margin: 0 0 18px 0;
+  color: #212121;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.34;
+  letter-spacing: -0.25px;
+}
+
+.evoca-bio-description {
+  margin: 0 0 28px 0;
+  color: #4a4a4a;
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1.62;
+  max-width: 470px;
+}
+
+.evoca-bio-bottom-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 495px;
+}
+
+.evoca-bio-qr-box {
+  width: 158px;
+  height: 158px;
+  background-color: #ffffff;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.evoca-bio-qr-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.evoca-bio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 36px;
+  border-radius: 9999px;
+  background-color: #6D1ED4;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  margin-bottom: 4px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.evoca-bio-btn:hover {
+  background-color: #5b16b5;
+}
+
+.evoca-bio-btn:active {
+  transform: scale(0.98);
+}
+
+/* Ադապտիվություն (Responsive) */
+@media (max-width: 992px) {
+  .evoca-bio-container {
+    flex-direction: column;
+    gap: 36px;
+    text-align: left;
+  }
+
+  .evoca-bio-visual {
+    flex: none;
+    width: 100%;
+    max-width: 420px;
+    height: 390px;
+  }
+
+  .evoca-bio-dots-ring {
+    width: 410px;
+    height: 410px;
+  }
+
+  .evoca-bio-face-img {
+    width: 340px;
+    height: 380px;
+  }
+
+  .evoca-bio-bottom-row {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .evoca-bio-title {
+    font-size: 25px;
+  }
+
+  .evoca-bio-bottom-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
