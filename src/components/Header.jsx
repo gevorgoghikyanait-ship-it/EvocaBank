@@ -1,36 +1,59 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import "./Header.css";
 
 export default function Header() {
-  const [activeTab, setActiveTab] = useState("Անհատ");
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  const [activeTab, setActiveTab] = useState(
+    location.pathname === "/instant-payments"
+      ? "Ակնթարթային վճարումներ"
+      : "Անհատ"
+  );
   const [openDropdown, setOpenDropdown] = useState(null);
 
   const leftNav = [
-    "Անհատ",
-    "Բիզնես",
-    "Ակնթարթային վճարումներ",
-    "Մեր մասին",
-    "Նորություններ",
-    "Բլոգ",
-    "Կարիերա",
+    { label: "Անհատ", path: "/" },
+    { label: "Բիզնես", path: null },
+    { label: "Ակնթարթային վճարումներ", path: "/instant-payments" },
+    { label: "Մեր մասին", path: null },
+    { label: "Նորություններ", path: null },
+    { label: "Բլոգ", path: null },
+    { label: "Կարիերա", path: null },
   ];
+
+  useEffect(() => {
+    if (location.pathname === "/instant-payments") {
+      setActiveTab("Ակնթարթային վճարումներ");
+    } else if (location.pathname === "/") {
+      setActiveTab("Անհատ");
+    }
+  }, [location.pathname]);
+
+  const handleNavClick = (item) => {
+    setActiveTab(item.label);
+    if (item.path) {
+      navigate(item.path);
+    }
+  };
 
   return (
     <header className="evoca-header">
       <div className="evoca-header-container">
-        
         {/* Ձախ հատված՝ հիմնական մենյու */}
         <nav className="evoca-nav-left">
-          {leftNav.map((label) => {
-            const isActive = activeTab === label;
+          {leftNav.map((item) => {
+            const isActive = activeTab === item.label;
             return (
               <button
-                key={label}
-                onClick={() => setActiveTab(label)}
+                key={item.label}
+                type="button"
+                onClick={() => handleNavClick(item)}
                 className={`evoca-nav-item ${isActive ? "active" : ""}`}
               >
                 {isActive && <span className="evoca-active-bar" />}
-                {label}
+                {item.label}
               </button>
             );
           })}
@@ -38,10 +61,10 @@ export default function Header() {
 
         {/* Աջ հատված՝ Առցանց հայտեր, Հետադարձ կապ և պատկերակներ */}
         <div className="evoca-nav-right">
-          
           {/* Dropdown 1: Առցանց հայտեր */}
           <div className="evoca-dropdown-wrapper">
             <button
+              type="button"
               onClick={() =>
                 setOpenDropdown(openDropdown === "apps" ? null : "apps")
               }
@@ -81,6 +104,7 @@ export default function Header() {
           {/* Dropdown 2: Հետադարձ կապ */}
           <div className="evoca-dropdown-wrapper">
             <button
+              type="button"
               onClick={() =>
                 setOpenDropdown(openDropdown === "contact" ? null : "contact")
               }
@@ -117,21 +141,21 @@ export default function Header() {
           {/* Պատկերակներ */}
           <div className="evoca-icons-group">
             {/* Location Pin */}
-            <button aria-label="Մասնաճյուղեր" className="evoca-icon-btn">
+            <button type="button" aria-label="Մասնաճյուղեր" className="evoca-icon-btn">
               <svg className="evoca-icon" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
               </svg>
             </button>
 
             {/* Question Mark Circle */}
-            <button aria-label="Օգնություն" className="evoca-icon-btn">
+            <button type="button" aria-label="Օգնություն" className="evoca-icon-btn">
               <svg className="evoca-icon" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z" />
               </svg>
             </button>
 
             {/* Globe */}
-            <button aria-label="Լեզու" className="evoca-icon-btn">
+            <button type="button" aria-label="Լեզու" className="evoca-icon-btn">
               <svg
                 className="evoca-icon"
                 viewBox="0 0 24 24"
@@ -148,7 +172,7 @@ export default function Header() {
             </button>
 
             {/* Search Magnifier */}
-            <button aria-label="Որոնում" className="evoca-icon-btn">
+            <button type="button" aria-label="Որոնում" className="evoca-icon-btn">
               <svg
                 className="evoca-icon"
                 viewBox="0 0 24 24"
@@ -164,7 +188,7 @@ export default function Header() {
             </button>
 
             {/* Hamburger Menu */}
-            <button aria-label="Մենյու" className="evoca-icon-btn evoca-menu-btn">
+            <button type="button" aria-label="Մենյու" className="evoca-icon-btn evoca-menu-btn">
               <svg
                 className="evoca-menu-icon"
                 viewBox="0 0 24 20"

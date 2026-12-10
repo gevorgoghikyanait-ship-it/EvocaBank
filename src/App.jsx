@@ -1,3 +1,4 @@
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Header from "./components/Header";
 import Navbar from "./components/Navbar";
 import HeroSlider from "./components/HeroSlider";
@@ -10,12 +11,12 @@ import PartnersSection from "./components/PartnersSection";
 import LatestNewsSection from "./components/LatestNewsSection";
 import RatesAndAddressesSection from "./components/RatesAndAddressesSection";
 import ReviewsSection from "./components/ReviewsSection";
+import FooterSection from "./components/FooterSection";
+import InstantPaymentsPage from "./pages/InstantPaymentsPage";
 
-export default function App() {
+function HomePage() {
   return (
-    <div className="min-h-screen bg-white">
-      <Header />
-      <Navbar />
+    <>
       <HeroSlider />
       <BiometricSection />
       <BestFromEvocaSection />
@@ -26,6 +27,24 @@ export default function App() {
       <LatestNewsSection />
       <RatesAndAddressesSection />
       <ReviewsSection />
-    </div>
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <div className="min-h-screen bg-white">
+        <Header />
+        <Navbar />
+
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/instant-payments" element={<InstantPaymentsPage />} />
+        </Routes>
+
+        <FooterSection />
+      </div>
+    </BrowserRouter>
   );
 }
