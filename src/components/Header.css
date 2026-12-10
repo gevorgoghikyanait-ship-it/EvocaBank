@@ -1,0 +1,173 @@
+.evoca-header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f3f4f6;
+  user-select: none;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.evoca-header-container {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+/* Ձախ մենյու */
+.evoca-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 100%;
+}
+
+.evoca-nav-item {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #141414;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.evoca-nav-item:hover {
+  color: #7C2AE8;
+}
+
+.evoca-nav-item.active {
+  color: #7C2AE8;
+  font-weight: 600;
+}
+
+.evoca-active-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: #7C2AE8;
+  border-bottom-left-radius: 1px;
+  border-bottom-right-radius: 1px;
+}
+
+/* Աջ հատված */
+.evoca-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.evoca-dropdown-wrapper {
+  position: relative;
+}
+
+.evoca-dropdown-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #7C2AE8;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.evoca-dropdown-btn:hover {
+  opacity: 0.8;
+}
+
+.evoca-chevron {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.2s ease;
+}
+
+.evoca-chevron.rotate {
+  transform: rotate(180deg);
+}
+
+.evoca-dropdown-menu {
+  position: absolute;
+  right: 0;
+  margin-top: 12px;
+  width: 208px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 4px 10px -2px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f3f4f6;
+  padding: 8px 0;
+  z-index: 50;
+}
+
+.evoca-dropdown-menu-sm {
+  width: 192px;
+}
+
+.evoca-dropdown-link {
+  display: block;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #141414;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.evoca-dropdown-link:hover {
+  background-color: #faf5ff;
+  color: #7C2AE8;
+}
+
+/* Պատկերակներ */
+.evoca-icons-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-left: 4px;
+}
+
+.evoca-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #111111;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.evoca-icon-btn:hover {
+  color: #7C2AE8;
+}
+
+.evoca-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.evoca-menu-btn {
+  margin-left: 4px;
+}
+
+.evoca-menu-icon {
+  width: 21px;
+  height: 18px;
+}
