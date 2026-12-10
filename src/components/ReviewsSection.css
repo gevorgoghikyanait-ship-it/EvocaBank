@@ -1,0 +1,271 @@
+.evoca-reviews-wrapper {
+  width: 100%;
+  background-color: #ffffff;
+  font-family: "Noto Sans Armenian", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Բաց մանուշակագույն հիմնական շերտը */
+.evoca-reviews-panel {
+  position: relative;
+  width: 100%;
+  min-height: 330px;
+  background-color: #f6f2fc;
+  padding: 36px 24px 32px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ձախ և աջ ձեռքի նկարները */
+.evoca-reviews-hand-left {
+  position: absolute;
+  top: 6px;
+  left: 20%;
+  width: 78px;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.evoca-reviews-hand-right {
+  position: absolute;
+  top: 18px;
+  right: 22%;
+  width: 82px;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+/* Զիգզագ դեկորացիաներ */
+.evoca-reviews-zigzag-left {
+  position: absolute;
+  left: 24.5%;
+  bottom: 72px;
+  width: 15px;
+  height: 54px;
+  background: linear-gradient(180deg, #b894ff 0%, #8d5cf6 100%);
+  clip-path: polygon(
+    22% 0%,
+    95% 18%,
+    28% 36%,
+    95% 54%,
+    28% 72%,
+    95% 90%,
+    42% 100%,
+    0% 82%,
+    66% 64%,
+    0% 46%,
+    66% 28%,
+    0% 10%
+  );
+  transform: rotate(-16deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.evoca-reviews-zigzag-right {
+  position: absolute;
+  right: 21.5%;
+  bottom: 42px;
+  width: 15px;
+  height: 52px;
+  background: linear-gradient(180deg, #ff70c8 0%, #f048b0 100%);
+  clip-path: polygon(
+    22% 0%,
+    95% 18%,
+    28% 36%,
+    95% 54%,
+    28% 72%,
+    95% 90%,
+    42% 100%,
+    0% 82%,
+    66% 64%,
+    0% 46%,
+    66% 28%,
+    0% 10%
+  );
+  transform: rotate(-18deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Կենտրոնական բովանդակություն */
+.evoca-reviews-content {
+  position: relative;
+  z-index: 2;
+  max-width: 560px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: evocaReviewFade 0.25s ease;
+}
+
+@keyframes evocaReviewFade {
+  from {
+    opacity: 0.45;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.evoca-reviews-stars {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.evoca-reviews-quote-box {
+  position: relative;
+  width: 100%;
+  padding: 0 28px;
+  margin-bottom: 24px;
+}
+
+.evoca-quote-open {
+  position: absolute;
+  top: 2px;
+  left: -14px;
+}
+
+.evoca-quote-close {
+  position: absolute;
+  right: -12px;
+  bottom: 10px;
+}
+
+.evoca-reviews-quote {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.62;
+  color: #27272e;
+}
+
+.evoca-reviews-link {
+  color: #5d12d2;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.evoca-reviews-link:hover {
+  text-decoration: underline;
+}
+
+/* Հեղինակի տվյալները */
+.evoca-reviews-author-block {
+  margin-bottom: 24px;
+}
+
+.evoca-reviews-author {
+  font-size: 12px;
+  font-weight: 700;
+  color: #222229;
+  line-height: 1.4;
+  margin-bottom: 3px;
+}
+
+.evoca-reviews-role {
+  font-size: 11px;
+  font-weight: 400;
+  color: #6b6b75;
+  line-height: 1.35;
+}
+
+/* Սլայդերի 5 կետիկները */
+.evoca-reviews-dots {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+}
+
+.evoca-reviews-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: none;
+  border-radius: 9999px;
+  background-color: #c7c7cf;
+  cursor: pointer;
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.evoca-reviews-dot:hover {
+  transform: scale(1.2);
+}
+
+.evoca-reviews-dot.is-active {
+  background-color: #5d12d2;
+  transform: scale(1.15);
+}
+
+/* Ներքևի սպիտակ շերտի թարմացման տողը */
+.evoca-reviews-footer {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 12px 24px 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.evoca-reviews-updated {
+  font-size: 10px;
+  font-weight: 400;
+  color: #7c7c86;
+  letter-spacing: 0.1px;
+}
+
+/* Ադապտիվություն */
+@media (max-width: 1100px) {
+  .evoca-reviews-hand-left {
+    left: 6%;
+    width: 66px;
+  }
+
+  .evoca-reviews-hand-right {
+    right: 6%;
+    width: 70px;
+  }
+
+  .evoca-reviews-zigzag-left {
+    left: 11%;
+  }
+
+  .evoca-reviews-zigzag-right {
+    right: 9%;
+  }
+}
+
+@media (max-width: 760px) {
+  .evoca-reviews-hand-left,
+  .evoca-reviews-hand-right,
+  .evoca-reviews-zigzag-left,
+  .evoca-reviews-zigzag-right {
+    display: none;
+  }
+
+  .evoca-reviews-quote-box {
+    padding: 0 12px;
+  }
+
+  .evoca-quote-open {
+    left: -6px;
+  }
+
+  .evoca-quote-close {
+    right: -4px;
+  }
+}
